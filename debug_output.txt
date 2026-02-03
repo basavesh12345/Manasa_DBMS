@@ -1,0 +1,17 @@
+--- EXAMS ---
+ID: 31, Name: DBMS, Date: '2026-01-05' (Type: <class 'datetime.date'>), Slot: '14:30-16:30'
+ID: 32, Name: TOC, Date: '2026-01-06' (Type: <class 'datetime.date'>), Slot: '14:30-16:30'
+ID: 33, Name: AIML, Date: '2026-01-07' (Type: <class 'datetime.date'>), Slot: '09:30-11:30'
+ID: 34, Name: CLOUD, Date: '2026-01-08' (Type: <class 'datetime.date'>), Slot: '14:30-16:30'
+ID: 35, Name: POME, Date: '2026-01-09' (Type: <class 'datetime.date'>), Slot: '09:30-11:30'
+ID: 36, Name: OS, Date: '2026-02-05' (Type: <class 'datetime.date'>), Slot: '09:30-11:30'
+ID: 37, Name: LDCO, Date: '2026-02-06' (Type: <class 'datetime.date'>), Slot: '14:30-16:30'
+ID: 38, Name: Math-03, Date: '2026-02-07' (Type: <class 'datetime.date'>), Slot: '09:30-11:30'
+ID: 39, Name: DSA, Date: '2026-02-08' (Type: <class 'datetime.date'>), Slot: '14:30-16:30'
+ID: 40, Name: Elective-02, Date: '2026-02-09' (Type: <class 'datetime.date'>), Slot: '09:30-11:30'
+
+--- ALLOCATIONS ---
+Total entries in allocation attached to exams: 3240
+
+--- TEST QUERY FOR 2025-10-25 ---
+Stats count for '2025-10-25': {'count': 0}

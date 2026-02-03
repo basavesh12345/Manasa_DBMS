@@ -1,0 +1,92 @@
+[
+    {
+        "fac_id": "FAC001",
+        "name": "Dr Mamatha GS",
+        "mail": "mamatha.gs@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC002",
+        "name": "Dr Ashwini KB",
+        "mail": "ashwini.kb@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC003",
+        "name": "Dr Vanishree K",
+        "mail": "vanishree.k@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC004",
+        "name": "Dr Merin Meleet",
+        "mail": "merin.meleet@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC005",
+        "name": "S G Ragavendra Prasad",
+        "mail": "s.prasad@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC006",
+        "name": "Rekha KS",
+        "mail": "rekha.ks@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC007",
+        "name": "Swetha S",
+        "mail": "swetha.s@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC008",
+        "name": "Srinivas BK",
+        "mail": "srinivas.bk@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC009",
+        "name": "Sushmitha N",
+        "mail": "sushmitha.n@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC010",
+        "name": "Dr Kavitha SN",
+        "mail": "kavitha.sn@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC011",
+        "name": "Rashmi R",
+        "mail": "rashmi.r@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC012",
+        "name": "Dr Anala MR",
+        "mail": "anala.mr@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC013",
+        "name": "Dr Padmashree T",
+        "mail": "padmashree.t@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC014",
+        "name": "Poornima Kulkarni",
+        "mail": "poornima.kulkarni@rvce.edu.in",
+        "dept": "ISE"
+    },
+    {
+        "fac_id": "FAC015",
+        "name": "Chethana R",
+        "mail": "chethana.r@rvce.edu.in",
+        "dept": "ISE"
+    }
+]

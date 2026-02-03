@@ -1,0 +1,38 @@
+[
+    {
+        "room_id": "IS224",
+        "location": "1st floor",
+        "benches": 24,
+        "capacity": 72
+    },
+    {
+        "room_id": "IS110",
+        "location": "grnd floor",
+        "benches": 20,
+        "capacity": 40
+    },
+    {
+        "room_id": "IS106A",
+        "location": "grnd floor",
+        "benches": 18,
+        "capacity": 54
+    },
+    {
+        "room_id": "IS112",
+        "location": "grnd floor",
+        "benches": 24,
+        "capacity": 72
+    },
+    {
+        "room_id": "AS002",
+        "location": "grnd aerospace side",
+        "benches": 20,
+        "capacity": 40
+    },
+    {
+        "room_id": "AS003",
+        "location": "grnd aerospace side",
+        "benches": 20,
+        "capacity": 40
+    }
+]

@@ -1,0 +1,642 @@
+[
+    {
+        "alloc_id": 1,
+        "room_id": "IS112",
+        "exam_id": 31,
+        "no_students": 72,
+        "exam_name": "DBMS",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 2,
+        "room_id": "IS112B",
+        "exam_id": 31,
+        "no_students": 72,
+        "exam_name": "DBMS",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 3,
+        "room_id": "IS224",
+        "exam_id": 31,
+        "no_students": 72,
+        "exam_name": "DBMS",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 4,
+        "room_id": "IS106A",
+        "exam_id": 31,
+        "no_students": 31,
+        "exam_name": "DBMS",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 5,
+        "room_id": "AS002",
+        "exam_id": 31,
+        "no_students": 20,
+        "exam_name": "DBMS",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 6,
+        "room_id": "AS003",
+        "exam_id": 31,
+        "no_students": 20,
+        "exam_name": "DBMS",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 7,
+        "room_id": "IS110",
+        "exam_id": 31,
+        "no_students": 20,
+        "exam_name": "DBMS",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 8,
+        "room_id": "AS004",
+        "exam_id": 31,
+        "no_students": 17,
+        "exam_name": "DBMS",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 9,
+        "room_id": "IS112",
+        "exam_id": 32,
+        "no_students": 72,
+        "exam_name": "TOC",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 10,
+        "room_id": "IS112B",
+        "exam_id": 32,
+        "no_students": 72,
+        "exam_name": "TOC",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 11,
+        "room_id": "IS224",
+        "exam_id": 32,
+        "no_students": 72,
+        "exam_name": "TOC",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 12,
+        "room_id": "IS106A",
+        "exam_id": 32,
+        "no_students": 31,
+        "exam_name": "TOC",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 13,
+        "room_id": "AS002",
+        "exam_id": 32,
+        "no_students": 20,
+        "exam_name": "TOC",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 14,
+        "room_id": "AS003",
+        "exam_id": 32,
+        "no_students": 20,
+        "exam_name": "TOC",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 15,
+        "room_id": "IS110",
+        "exam_id": 32,
+        "no_students": 20,
+        "exam_name": "TOC",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 16,
+        "room_id": "AS004",
+        "exam_id": 32,
+        "no_students": 17,
+        "exam_name": "TOC",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 17,
+        "room_id": "IS112",
+        "exam_id": 33,
+        "no_students": 72,
+        "exam_name": "AIML",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 18,
+        "room_id": "IS112B",
+        "exam_id": 33,
+        "no_students": 72,
+        "exam_name": "AIML",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 19,
+        "room_id": "IS224",
+        "exam_id": 33,
+        "no_students": 72,
+        "exam_name": "AIML",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 20,
+        "room_id": "IS106A",
+        "exam_id": 33,
+        "no_students": 31,
+        "exam_name": "AIML",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 21,
+        "room_id": "AS002",
+        "exam_id": 33,
+        "no_students": 20,
+        "exam_name": "AIML",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 22,
+        "room_id": "AS003",
+        "exam_id": 33,
+        "no_students": 20,
+        "exam_name": "AIML",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 23,
+        "room_id": "IS110",
+        "exam_id": 33,
+        "no_students": 20,
+        "exam_name": "AIML",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 24,
+        "room_id": "AS004",
+        "exam_id": 33,
+        "no_students": 17,
+        "exam_name": "AIML",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 25,
+        "room_id": "IS112",
+        "exam_id": 34,
+        "no_students": 72,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 26,
+        "room_id": "IS112B",
+        "exam_id": 34,
+        "no_students": 72,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 27,
+        "room_id": "IS224",
+        "exam_id": 34,
+        "no_students": 72,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 28,
+        "room_id": "IS106A",
+        "exam_id": 34,
+        "no_students": 31,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 29,
+        "room_id": "AS002",
+        "exam_id": 34,
+        "no_students": 20,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 30,
+        "room_id": "AS003",
+        "exam_id": 34,
+        "no_students": 20,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 31,
+        "room_id": "IS110",
+        "exam_id": 34,
+        "no_students": 20,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 32,
+        "room_id": "AS004",
+        "exam_id": 34,
+        "no_students": 17,
+        "exam_name": "CLOUD",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 33,
+        "room_id": "IS112",
+        "exam_id": 35,
+        "no_students": 72,
+        "exam_name": "POME",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 34,
+        "room_id": "IS112B",
+        "exam_id": 35,
+        "no_students": 72,
+        "exam_name": "POME",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 35,
+        "room_id": "IS224",
+        "exam_id": 35,
+        "no_students": 72,
+        "exam_name": "POME",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 36,
+        "room_id": "IS106A",
+        "exam_id": 35,
+        "no_students": 31,
+        "exam_name": "POME",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 37,
+        "room_id": "AS002",
+        "exam_id": 35,
+        "no_students": 20,
+        "exam_name": "POME",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 38,
+        "room_id": "AS003",
+        "exam_id": 35,
+        "no_students": 20,
+        "exam_name": "POME",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 39,
+        "room_id": "IS110",
+        "exam_id": 35,
+        "no_students": 20,
+        "exam_name": "POME",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 40,
+        "room_id": "AS004",
+        "exam_id": 35,
+        "no_students": 17,
+        "exam_name": "POME",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 41,
+        "room_id": "IS112",
+        "exam_id": 36,
+        "no_students": 72,
+        "exam_name": "OS",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 42,
+        "room_id": "IS112B",
+        "exam_id": 36,
+        "no_students": 72,
+        "exam_name": "OS",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 43,
+        "room_id": "IS224",
+        "exam_id": 36,
+        "no_students": 72,
+        "exam_name": "OS",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 44,
+        "room_id": "IS106A",
+        "exam_id": 36,
+        "no_students": 31,
+        "exam_name": "OS",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 45,
+        "room_id": "AS002",
+        "exam_id": 36,
+        "no_students": 20,
+        "exam_name": "OS",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 46,
+        "room_id": "AS003",
+        "exam_id": 36,
+        "no_students": 20,
+        "exam_name": "OS",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 47,
+        "room_id": "IS110",
+        "exam_id": 36,
+        "no_students": 20,
+        "exam_name": "OS",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 48,
+        "room_id": "AS004",
+        "exam_id": 36,
+        "no_students": 17,
+        "exam_name": "OS",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 49,
+        "room_id": "IS112",
+        "exam_id": 37,
+        "no_students": 72,
+        "exam_name": "LDCO",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 50,
+        "room_id": "IS112B",
+        "exam_id": 37,
+        "no_students": 72,
+        "exam_name": "LDCO",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 51,
+        "room_id": "IS224",
+        "exam_id": 37,
+        "no_students": 72,
+        "exam_name": "LDCO",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 52,
+        "room_id": "IS106A",
+        "exam_id": 37,
+        "no_students": 31,
+        "exam_name": "LDCO",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 53,
+        "room_id": "AS002",
+        "exam_id": 37,
+        "no_students": 20,
+        "exam_name": "LDCO",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 54,
+        "room_id": "AS003",
+        "exam_id": 37,
+        "no_students": 20,
+        "exam_name": "LDCO",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 55,
+        "room_id": "IS110",
+        "exam_id": 37,
+        "no_students": 20,
+        "exam_name": "LDCO",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 56,
+        "room_id": "AS004",
+        "exam_id": 37,
+        "no_students": 17,
+        "exam_name": "LDCO",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 57,
+        "room_id": "IS112",
+        "exam_id": 38,
+        "no_students": 72,
+        "exam_name": "Math-03",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 58,
+        "room_id": "IS112B",
+        "exam_id": 38,
+        "no_students": 72,
+        "exam_name": "Math-03",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 59,
+        "room_id": "IS224",
+        "exam_id": 38,
+        "no_students": 72,
+        "exam_name": "Math-03",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 60,
+        "room_id": "IS106A",
+        "exam_id": 38,
+        "no_students": 31,
+        "exam_name": "Math-03",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 61,
+        "room_id": "AS002",
+        "exam_id": 38,
+        "no_students": 20,
+        "exam_name": "Math-03",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 62,
+        "room_id": "AS003",
+        "exam_id": 38,
+        "no_students": 20,
+        "exam_name": "Math-03",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 63,
+        "room_id": "IS110",
+        "exam_id": 38,
+        "no_students": 20,
+        "exam_name": "Math-03",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 64,
+        "room_id": "AS004",
+        "exam_id": 38,
+        "no_students": 17,
+        "exam_name": "Math-03",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 65,
+        "room_id": "IS112",
+        "exam_id": 39,
+        "no_students": 72,
+        "exam_name": "DSA",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 66,
+        "room_id": "IS112B",
+        "exam_id": 39,
+        "no_students": 72,
+        "exam_name": "DSA",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 67,
+        "room_id": "IS224",
+        "exam_id": 39,
+        "no_students": 72,
+        "exam_name": "DSA",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 68,
+        "room_id": "IS106A",
+        "exam_id": 39,
+        "no_students": 31,
+        "exam_name": "DSA",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 69,
+        "room_id": "AS002",
+        "exam_id": 39,
+        "no_students": 20,
+        "exam_name": "DSA",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 70,
+        "room_id": "AS003",
+        "exam_id": 39,
+        "no_students": 20,
+        "exam_name": "DSA",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 71,
+        "room_id": "IS110",
+        "exam_id": 39,
+        "no_students": 20,
+        "exam_name": "DSA",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 72,
+        "room_id": "AS004",
+        "exam_id": 39,
+        "no_students": 17,
+        "exam_name": "DSA",
+        "fac_id": "FAC008"
+    },
+    {
+        "alloc_id": 73,
+        "room_id": "IS112",
+        "exam_id": 40,
+        "no_students": 72,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC001"
+    },
+    {
+        "alloc_id": 74,
+        "room_id": "IS112B",
+        "exam_id": 40,
+        "no_students": 72,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC002"
+    },
+    {
+        "alloc_id": 75,
+        "room_id": "IS224",
+        "exam_id": 40,
+        "no_students": 72,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC003"
+    },
+    {
+        "alloc_id": 76,
+        "room_id": "IS106A",
+        "exam_id": 40,
+        "no_students": 31,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC004"
+    },
+    {
+        "alloc_id": 77,
+        "room_id": "AS002",
+        "exam_id": 40,
+        "no_students": 20,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC005"
+    },
+    {
+        "alloc_id": 78,
+        "room_id": "AS003",
+        "exam_id": 40,
+        "no_students": 20,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC006"
+    },
+    {
+        "alloc_id": 79,
+        "room_id": "IS110",
+        "exam_id": 40,
+        "no_students": 20,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC007"
+    },
+    {
+        "alloc_id": 80,
+        "room_id": "AS004",
+        "exam_id": 40,
+        "no_students": 17,
+        "exam_name": "Elective-02",
+        "fac_id": "FAC008"
+    }
+]

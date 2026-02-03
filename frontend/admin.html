@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | ExamAssist</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .admin-card {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            padding: 1.5rem;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(0, 0, 0, 0.02);
+            transition: transform 0.2s;
+        }
+        .admin-card:hover {
+            transform: translateY(-2px);
+        }
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+        .form-input {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        .btn-primary {
+            width: 100%;
+            padding: 0.75rem;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-primary:hover {
+            background: #2563eb; 
+        }
+        .stats-grid {
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+            gap: 1.5rem; 
+            margin-bottom: 2rem;
+        }
+        .stat-box {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: var(--border-radius-lg);
+            text-align: center;
+            border: 1px solid #e2e8f0;
+        }
+        .stat-number {
+             font-size: 2.5rem;
+             font-weight: 700;
+             color: var(--primary-color);
+        }
+        .stat-label {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        .actions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary-color)"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                ExamAssist Admin
+            </div>
+            
+            <nav style="flex: 1;">
+                <a href="#" class="nav-item active">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                    Dashboard
+                </a>
+            </nav>
+
+            <div style="padding-top: 1rem; border-top: 1px solid #f1f5f9;">
+                <button onclick="logout()" class="nav-item" style="width: 100%; border: none; background: transparent; color: var(--error);">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                    Logout
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header-bar">
+                <div>
+                    <h1 style="font-size: 1.75rem; font-weight: 700; color: var(--text-primary);">Admin Dashboard</h1>
+                    <p style="color: var(--text-secondary);">Manage exams, rooms, and faculty.</p>
+                </div>
+                 <div class="user-profile">
+                    <div style="text-align: right; margin-right: 0.5rem;">
+                        <div style="font-weight: 600; font-size: 0.9rem;">Admin</div>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Global Date/Slot Filter for Stats -->
+             <section style="margin-bottom: 2rem; background: white; padding: 1rem; border-radius: 12px; display: flex; gap: 1rem; align-items: center; border: 1px solid #e2e8f0;">
+                <span style="font-weight: 600; color: var(--text-primary);">View Stats For:</span>
+                <input type="date" id="statsDate" class="form-input" style="width: auto;">
+                <select id="statsSlot" class="form-input" style="width: auto;">
+                    <option value="">All Slots</option>
+                    <option value="09:30-11:30">09:30 - 11:30</option>
+                    <option value="14:30-16:30">14:30 - 16:30</option>
+                </select>
+                <button onclick="loadStats()" class="btn-primary" style="width: auto; padding: 0.5rem 1.5rem;">Refresh Stats</button>
+            </section>
+
+            <!-- Stats -->
+            <div class="stats-grid">
+                <div class="stat-box">
+                     <div class="stat-number" id="totalStudents">-</div>
+                     <div class="stat-label">Total Students Writing</div>
+                </div>
+                 <div class="stat-box">
+                     <div class="stat-number" id="activeRooms">-</div>
+                     <div class="stat-label">Active Rooms</div>
+                </div>
+            </div>
+
+            <div class="actions-grid">
+                
+                <!-- Card 1: Update Timetable -->
+                <div class="admin-card">
+                    <h3 style="margin-top: 0; margin-bottom: 1rem;">Update Timetable</h3>
+                    <form onsubmit="handleTimetableUpdate(event)">
+                        <div class="form-group">
+                            <label class="form-label">Exam Name</label>
+                            <input type="text" name="exam_name" placeholder="e.g. DBMS" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">New Date</label>
+                            <input type="date" name="new_date" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">New Slot</label>
+                            <select name="new_slot" required class="form-input">
+                                <option value="09:30-11:30">09:30 - 11:30</option>
+                                <option value="14:30-16:30">14:30 - 16:30</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primary">Update Timetable</button>
+                    </form>
+                </div>
+
+                <!-- Card 2: Change Faculty -->
+                <div class="admin-card">
+                    <h3 style="margin-top: 0; margin-bottom: 1rem;">Change Faculty</h3>
+                    <form onsubmit="handleChangeFaculty(event)">
+                        <div class="form-group">
+                            <label class="form-label">Date</label>
+                            <input type="date" name="date" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Slot</label>
+                            <select name="slot" required class="form-input">
+                                <option value="09:30-11:30">09:30 - 11:30</option>
+                                <option value="14:30-16:30">14:30 - 16:30</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Room ID</label>
+                             <input type="text" name="room_id" placeholder="e.g. IS101" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">New Faculty ID</label>
+                            <input type="text" name="fac_id" placeholder="e.g. FAC009" required class="form-input">
+                        </div>
+                        <button type="submit" class="btn-primary">Assign Faculty</button>
+                    </form>
+                </div>
+
+                <!-- Card 3: Change Room -->
+                <div class="admin-card">
+                    <h3 style="margin-top: 0; margin-bottom: 1rem;">Change Room</h3>
+                    <form onsubmit="handleChangeRoom(event)">
+                        <div class="form-group">
+                            <label class="form-label">Date</label>
+                            <input type="date" name="date" required class="form-input">
+                        </div>
+                         <div class="form-group">
+                            <label class="form-label">Slot</label>
+                            <select name="slot" required class="form-input">
+                                <option value="09:30-11:30">09:30 - 11:30</option>
+                                <option value="14:30-16:30">14:30 - 16:30</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Current Room</label>
+                            <input type="text" name="prev_room" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">New Room</label>
+                            <input type="text" name="new_room" required class="form-input">
+                        </div>
+                        <button type="submit" class="btn-primary" style="background: #ef4444;">Change Room</button>
+                        <p style="font-size: 0.75rem; color: #666; margin-top: 0.5rem;">*Emails will be sent automatically.</p>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Room Stats Table -->
+            <div class="admin-card" style="margin-top: 2rem;">
+                <h3 style="margin-top: 0;">Room Occupancy Stats</h3>
+                <div id="roomStatsTable" style="margin-top: 1rem;">
+                    <p style="color: #666;">Select a date to view room details.</p>
+                </div>
+            </div>
+
+        </main>
+    </div>
+    
+    <script src="api.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
